@@ -5,6 +5,15 @@
 // member's card links to it. There are no photos: cards render an initials
 // monogram, so a forking charity never has to source or host portrait images.
 
+import member1 from './team/john-hughes.json'
+import member2 from './team/susan-hughes.json'
+import member3 from './team/kristopher-kubicki.json'
+import member4 from './team/lollie-nuth.json'
+import member5 from './team/natalia-ramirez.json'
+import member6 from './team/julie-kendrick.json'
+import member7 from './team/steve-snow.json'
+import member8 from './team/jonny-kubicki.json'
+
 export type TeamMember = {
   /** Full name; the first + last initials seed the avatar monogram. */
   name: string
@@ -18,7 +27,16 @@ export type TeamMember = {
   linkedinUrl?: string
 }
 
-export const team: TeamMember[] = []
+export const team: TeamMember[] = [
+  member1,
+  member2,
+  member3,
+  member4,
+  member5,
+  member6,
+  member7,
+  member8,
+]
 
 // `team` is assembled from a fixed list of JSON imports, so its length never
 // drops to 0 when a fork blanks those JSON files (rather than deleting entries).

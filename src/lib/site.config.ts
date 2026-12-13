@@ -318,10 +318,6 @@ export const siteConfig: SiteConfig = {
     eventsFacebookPageUrl: 'https://www.facebook.com/freeforcharity',
     microsoftFormUrl: 'https://forms.office.com/r/vePxGq6JqG',
   },
-
-  // Footer-standard fields still awaiting the charity; each renders a visible
-  // 'awaiting information' placeholder until it is filled in.
-  pending: ['team'],
 }
 
 /**
